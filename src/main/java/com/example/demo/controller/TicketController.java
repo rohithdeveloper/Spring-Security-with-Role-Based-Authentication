@@ -31,7 +31,7 @@ public class TicketController {
 		
 	}
 	
-	@GetMapping("/getalltickets")
+	@GetMapping("/tickets/getalltickets")
 	public List<Ticket> getAllBookedTickets(){
 		List<Ticket> list=ticketservice.getAllTickets();
 		return list;
